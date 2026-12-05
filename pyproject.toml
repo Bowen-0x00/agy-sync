@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agy-sync"
+version = "1.0.0"
+description = "Securely push, pull, and diff agy-auth accounts between your local machine and remote SSH servers without leaving plaintext tokens behind."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Bowen-0x00" },
+]
+keywords = [
+    "antigravity",
+    "agy",
+    "agy-auth",
+    "ssh",
+    "sync",
+    "multi-account",
+    "cli",
+]
+dependencies = []
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/Bowen-0x00/agy-sync"
+Repository = "https://github.com/Bowen-0x00/agy-sync"
+Issues = "https://github.com/Bowen-0x00/agy-sync/issues"
+
+[project.scripts]
+agy-sync = "agy_sync.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
